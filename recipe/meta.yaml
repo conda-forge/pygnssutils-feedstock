@@ -1,5 +1,5 @@
 {% set name = "pygnssutils" %}
-{% set version = "1.3.2" %}
+{% set version = "1.3.3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pygnssutils-{{ version }}.tar.gz
-  sha256: 2b395e753673391e9ada3bcaaa94a5508de348d5eb71d3300b3caffa57477844
+  sha256: 10076da1037f6e701cb797de321df323045fca7e7cef1437512aad506759d877
 build:
   entry_points:
     - gnssstreamer = pygnssutils.gnssstreamer_cli:main
@@ -28,13 +28,13 @@ requirements:
   run:
     - python >={{ python_min }}
     - certifi >=2026.0.0
-    - pynmeagps >=1.2.0
+    - pynmeagps >=1.2.1
     - pyqgc >=1.0.1
     - pyrtcm >=1.2.1
     - pysbf2 >=1.0.7
     - pyserial >=3.5
     - pyspartn >=1.1.2
-    - pyubx2 >=1.4.1
+    - pyubx2 >=1.4.2
     - pyubxutils >=1.0.6
     - pyunigps >=1.0.1
 
